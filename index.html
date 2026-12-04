@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Site Rescue - Find what's broken. Fix what matters.</title>
+    <meta
+      name="description"
+      content="Site Rescue crawls up to 10 pages of your website, uncovers technical and SEO issues, and turns every finding into a prioritized rescue plan with developer tasks."
+    />
+    <!-- API base is resolved same-origin by default (via Express serving the app).
+     Override by setting VITE_API_BASE_URL in the environment, or by adding
+     a <meta name="site-rescue-api-base"> tag at build time.
+    -->
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="Site Rescue - Find what's broken. Fix what matters."
+    />
+    <meta
+      property="og:description"
+      content="Site Rescue crawls up to 10 pages of your website, uncovers technical and SEO issues, and turns every finding into a prioritized rescue plan with developer tasks."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="manifest" href="/manifest.webmanifest">
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "name": "Site Rescue",
+            "description": "Website crawling, auditing and AI-assisted remediation. Scan, prioritize, fix."
+          },
+          {
+            "@type": "Organization",
+            "name": "Site Rescue",
+            "description": "Site Rescue crawls your website, uncovers technical and SEO issues, and turns its findings into a prioritized rescue plan."
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "Site Rescue",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Web"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

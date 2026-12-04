@@ -13,8 +13,8 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const app = express();
 const PORT = process.env.PORT || 3000;
 
-// Serve the vanilla frontend from public/ (spec > Components > Express server).
-app.use(express.static(path.join(__dirname, '..', 'public')));
+// Serve the React frontend build from dist/
+app.use(express.static(path.join(__dirname, '..', 'dist')));
 app.use(express.json());
 
 // POST /api/scan (spec > Components > POST /api/scan): SSRF validation first —
