@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useReducedMotion, useState } from "react";
 import { motion } from "framer-motion";
 import {
   AlertTriangle,
@@ -68,6 +68,7 @@ export default function Hero({
           initial={{ opacity: 0, y: 14 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.55, ease: "easeOut" }}
+          reduceMotion="reduce"
           className="max-w-xl"
         >
           <p className="flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.2em] text-amber">
@@ -120,7 +121,7 @@ export default function Hero({
                   placeholder="https://yourwebsite.com"
                   aria-invalid={error ? true : undefined}
                   aria-describedby={error ? "scan-url-error" : "scan-url-help"}
-                  className="w-full rounded-md border border-line bg-surface py-3.5 pr-4 pl-10 font-mono text-[15px] text-bone placeholder:text-muted/70 focus:border-amber/70 focus:outline-none"
+                  className="w-full rounded-md border border-line bg-surface py-3.5 pr-2 sm:pr-4 pl-6 sm:pl-8 font-mono text-[15px] text-bone placeholder:text-muted/70 focus:border-amber/70 focus:outline-none"
                 />
               </div>
               <button
@@ -204,6 +205,7 @@ export default function Hero({
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.12, ease: "easeOut" }}
+          reduceMotion="reduce"
           className="lg:pt-10"
         >
           <ReportPreview />

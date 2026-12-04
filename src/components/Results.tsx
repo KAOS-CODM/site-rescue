@@ -221,6 +221,7 @@ export default function Results({
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.35, ease: "easeOut" }}
+          reduceMotion="reduce"
           className="grid grid-cols-2 gap-px overflow-hidden rounded-lg border border-line bg-line sm:grid-cols-4"
         >
           <SummaryCell
@@ -298,7 +299,7 @@ export default function Results({
               <>
                 {plan?.summary ? (
                   <div className="flex items-start gap-3">
-                    <p className="max-w-3xl text-[15.5px] leading-relaxed text-bone/90">
+                    <p className="max-w-full sm:max-w-2xl text-[15.5px] leading-relaxed text-bone/90">
                       {plan.summary}
                     </p>
                     <CopyButton value={plan.summary} label="Copy" />

@@ -63,6 +63,7 @@ export default function HowItWorks() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "-60px" }}
               transition={{ duration: 0.4, delay: i * 0.05, ease: "easeOut" }}
+          reduceMotion="reduce"
               className="bg-ink p-6 sm:p-8"
             >
               <div className="flex items-center gap-3">

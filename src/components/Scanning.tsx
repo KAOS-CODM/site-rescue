@@ -59,7 +59,7 @@ export default function Scanning({
     <section
       data-jiro-section="scanning"
       data-jiro-label="Scanning State"
-      className="min-h-[70vh] border-b border-line"
+      className="min-h-[50vh] sm:min-h-[40vh] border-b border-line"
     >
       <div className="mx-auto max-w-4xl px-5 py-16 sm:px-8 lg:py-24">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">

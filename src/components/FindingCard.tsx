@@ -82,7 +82,7 @@ export default function FindingCard({
             <span className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-[11px] text-muted">
               <span>{id}</span>
               {category && <span>· {category}</span>}
-              {url && <span className="truncate max-w-full">· {url}</span>}
+              {url && <span className="break-all font-mono text-[11px] text-muted">· {url}</span>}
             </span>
           </span>
           <ChevronDown

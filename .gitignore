@@ -6,3 +6,17 @@
 /devpost/learner-profile.md
 
 node_modules/
+
+.agents/
+.claude/
+CHANGELOG.md
+FINAL-REPORT.md
+agent/
+dist/
+identify
+migration-assessment.md
+package.json.backup.root
+public/jiro/
+server.log
+skills-lock.json
+src/server.js.backup
